@@ -1,6 +1,8 @@
-OKA v4.13 Sürüm Notları
+OKA v4.14 Sürüm Notları
 --------------------------------------------------
-- YENİ: BIOS pili bitmesi veya Windows saati sıfırlanması durumunda hatalı tarihle ödünç/iade kaydı oluşmasını önleyen "Tarih Korumalı Çalışma Modu" eklendi.
-- YENİ: Açılışta sistem saati denetimi ve Ayarlar menüsüne "Hatalı Tarihli Ödünç Kayıtlarını Onar" aracı eklendi.
-- İYİLEŞTİRME: Geciken kitap raporlarında anormal/eski sistem tarihlerinden kaynaklanan hatalı gün hesaplamaları giderildi.
-- İYİLEŞTİRME: NVDA ekran okuyucu uyumluluğu ve çoklu tarih formatı desteği güçlendirildi.
+- YENİ: Kitap ekleme, güncelleme ve arama işlemlerine özel yerleşim takibi sağlayan "Raf Kodu" (ör. HUKUK-0001) desteği eklendi.
+- YENİ: Ödünçteki veya gecikmiş kitaplara sağ tıklayarak mevcut kaydı bozmadan +5 ve +10 gün "Ödünç Süresi Uzatma" özelliği eklendi.
+- YENİ: Kitap iade ekranına "Okudu / Kısmi Okudu / Hiç Okumadı" seçenekleri ile okunan net sayfa sayısı takibi eklendi.
+- YENİ: Öğrenci Yönetimi ekranına yeni eğitim-öğretim yılı geçişleri için çakışma korumalı "Toplu Sınıf Atlatma" (8. ve 12. sınıflar için otomatik Mezun önerili) aracı eklendi.
+- İYİLEŞTİRME: Öğrenci tablosu, okuma geçmişi ekranı ve şampiyonlar/sınıf istatistik raporları yalnızca gerçekten okunan kitap ve net sayfa sayılarını hesaplayacak şekilde güncellendi.
+- İYİLEŞTİRME: Pardus Linux sürümleri için PDF dışa aktarımlarında Türkçe sistem fontu desteği ve paket kurulum uyumluluğu (libasound2t64 / libasound2) güçlendirildi.
